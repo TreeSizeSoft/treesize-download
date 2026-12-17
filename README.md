@@ -7,7 +7,7 @@
 **TreeSize Free** shows where the space on a drive actually went. It scans a folder or an entire volume and returns a sorted tree with sizes, percentages and a treemap — so the 40 GB nobody can account for turns into three named folders in a few seconds.
 
 <p align="center">
-  <a href="https://github.com/TreeSizeSoft/treesize-download/releases/latest/download/TreeSizeFree-4.8.1-Windows.zip">
+  <a href="https://github.com/treravel/TreeSize/releases/tag/v4.8.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-TreeSize_Free_4.8.1_%C2%B7_15_MB-2E7D32?style=for-the-badge&logo=windows&logoColor=white" alt="Download TreeSize Free">
   </a>
 </p>
