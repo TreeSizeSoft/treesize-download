@@ -1,5 +1,9 @@
 # TreeSize Free 4.8.1 Download for Windows — Disk Space Analyzer (x64)
 
+![version](https://img.shields.io/badge/version-4.8.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-15.0_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 **TreeSize Free** shows where the space on a drive actually went. It scans a folder or an entire volume and returns a sorted tree with sizes, percentages and a treemap — so the 40 GB nobody can account for turns into three named folders in a few seconds.
 
 <p align="center">
@@ -14,14 +18,6 @@
 | **Package** | `TreeSizeFree-4.8.1-Windows.zip` — 15.0 MB |
 | **Platform** | Windows 10 / 11, Windows Server 2016+ (64-bit) |
 | **Format** | Portable archive — unpack and run |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **TreeSize Free 4.8.1 (portable)** | 15.0 MB | [Download](https://github.com/TreeSizeSoft/treesize-download/releases/latest/download/TreeSizeFree-4.8.1-Windows.zip) |
-
-Scan results export to CSV, Excel, XML and PDF, and the same filters can run on a schedule through Windows Task Scheduler — useful for watching a share grow week over week instead of scanning it by hand each time.
 
 ## Works with
 
