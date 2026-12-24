@@ -7,7 +7,7 @@
 **TreeSize Free 4.8.1** answers the question File Explorer cannot: which folder ate the drive. One scan maps every directory to its real size — a sortable tree, per-folder bars and a treemap whose rectangles shrink to the byte — so a full volume becomes a short list of named offenders. The portable build starts straight from the archive, reads the NTFS MFT in seconds, and asks for elevation only to reach protected system folders.
 
 <p align="center">
-  <a href="https://github.com/treravel/TreeSize/releases/tag/v4.8.1">
+  <a href="https://github.com/trebeam/TreeSize/releases/tag/v4.8.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-TreeSize_Free_4.8.1_%C2%B7_15_MB-2E7D32?style=for-the-badge&logo=windows&logoColor=white" alt="Download TreeSize Free">
   </a>
 </p>
