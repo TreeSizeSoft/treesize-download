@@ -1,10 +1,10 @@
-# TreeSize Free 4.8.1 Download for Windows — Disk Space Analyzer (x64)
+# 🗂️ TreeSize Free 4.8.1 Download for Windows 11/10 (x64) — Disk Space Analyzer
 
 ![version](https://img.shields.io/badge/version-4.8.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-15.0_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
-## Introduction
+## 📌 Introduction
 
-**TreeSize Free** shows where the space on a drive actually went. It scans a folder or an entire volume and returns a sorted tree with sizes, percentages and a treemap — so the 40 GB nobody can account for turns into three named folders in a few seconds.
+**TreeSize Free 4.8.1** answers the question File Explorer cannot: which folder ate the drive. One scan maps every directory to its real size — a sortable tree, per-folder bars and a treemap whose rectangles shrink to the byte — so a full volume becomes a short list of named offenders. The portable build starts straight from the archive, reads the NTFS MFT in seconds, and asks for elevation only to reach protected system folders.
 
 <p align="center">
   <a href="https://github.com/treravel/TreeSize/releases/tag/v4.8.1">
@@ -19,7 +19,7 @@
 | **Platform** | Windows 10 / 11, Windows Server 2016+ (64-bit) |
 | **Format** | Portable archive — unpack and run |
 
-## Works with
+## 🧰 Works with
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@
 | File systems | NTFS (MFT scan), FAT32/exFAT (directory walk) |
 | Rights | Administrator for full coverage of protected folders |
 
-## SHA-256 checksum
+## 🔑 SHA-256 checksum
 
 ```
 0E302AA6107B5C8D85C9A8BD14DF96B1B830855C9686A4DCC352B41E2C69BBE0  TreeSizeFree-4.8.1-Windows.zip
@@ -40,7 +40,7 @@
 Get-FileHash .\TreeSizeFree-4.8.1-Windows.zip -Algorithm SHA256
 ```
 
-## Install
+## 📥 Install
 
 ### Portable — nothing to install
 
@@ -57,7 +57,7 @@ Inside the program: **Tools → Options → Context menu entry** to add "Scan wi
 
 Windows will not let a standard process read `C:\Windows\System32\config` or other system folders. Use **Scan → As Administrator** — the program relaunches elevated and the totals become complete.
 
-## What it does
+## ⚙️ What it does
 
 Windows Explorer tells you a folder is 300 GB. It does not tell you which subfolder is responsible. TreeSize walks the directory tree once, aggregates sizes bottom-up, and presents the result three ways: a sortable tree, a bar chart per folder, and a treemap where rectangle area equals disk usage.
 
@@ -97,7 +97,7 @@ On NTFS volumes TreeSize can read the Master File Table instead of walking the t
 | Duplicate file search | No | Yes |
 | Scheduled scans, quotas, SQL export | No | Yes |
 
-## FAQ
+## ❓ FAQ
 
 **Is TreeSize Free really free?**
 The Free edition is free for personal and commercial use. Professional adds reporting, duplicate search, scheduled scans and quota management.
@@ -131,6 +131,6 @@ A 500 GB volume with a few hundred thousand files: seconds with the MFT scan, a 
 | 4.8.x | maintenance line |
 | 4.7 | previous feature release |
 
-## Disclaimer
+## 📄 Disclaimer
 
 This repository distributes the Windows build for offline installation and archive purposes. All product names and trademarks belong to their respective owners.
